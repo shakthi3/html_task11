@@ -1,0 +1,10 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+}
+.external {
+  background-color: rgb(139, 83, 213);
+  padding: 20px;
+  margin: 10px;
+  border: 2px solid rgb(87, 47, 110);
+}
